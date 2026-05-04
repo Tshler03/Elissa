@@ -552,7 +552,7 @@ export default function SeasonalSpecial() {
                     position: 'absolute', inset: 0,
                     background: 'linear-gradient(225deg, rgba(255,255,255,0.04) 0%, transparent 50%)',
                   }} />
-                  <PageContent special={specials[nextIdx]} />
+                  <PageImage special={specials[nextIdx]} />
                 </div>
               </div>
             </div>
